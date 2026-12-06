@@ -7,14 +7,14 @@
         <title>Product Manager</title>
         <link rel="stylesheet" th:href="@{/css/style.css}">
         <style>
-            .table-container table td.product-name {
-                font-size: 1.35rem !important; /* Увеличиваем шрифт названия (~21px) */
-                font-weight: 700 !important;
+            tbody tr:first-child td {
+                padding-top: 18px;
+                padding-bottom: 18px;
+                font-size: 1.15rem;
             }
-            .table-container table th,
-            .table-container table td {
-                padding: 16px 20px !important; /* Увеличиваем высоты строк и отступы */
-                font-size: 1.1rem; /* Увеличиваем шрифт остальных ячеек */
+            tbody tr:first-child td.product-name {
+                font-size: 1.4rem;
+                font-weight: 700;
             }
         </style>
     </head>
