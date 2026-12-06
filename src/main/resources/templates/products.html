@@ -6,15 +6,15 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Product Manager</title>
         <link rel="stylesheet" th:href="@{/css/style.css}">
-        <link rel="stylesheet" th:href="@{/css/style.css}">
         <style>
-            td.product-name {
-                font-size: 1.25rem;
-                font-weight: 700;
+            .table-container table td.product-name {
+                font-size: 1.35rem !important; /* Увеличиваем шрифт названия (~21px) */
+                font-weight: 700 !important;
             }
-            table th,
-            table td {
-                padding: 14px 16px;
+            .table-container table th,
+            .table-container table td {
+                padding: 16px 20px !important; /* Увеличиваем высоты строк и отступы */
+                font-size: 1.1rem; /* Увеличиваем шрифт остальных ячеек */
             }
         </style>
     </head>
