@@ -1,0 +1,24 @@
+CREATE TABLE IF NOT EXISTS products (
+    id BIGSERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    price NUMERIC(10, 2) NOT NULL,
+    stock INT NOT NULL
+);
+
+INSERT INTO products (name, price, stock)
+SELECT 'Laptop Lenovo', 899.99, 15
+WHERE NOT EXISTS (SELECT 1 FROM products WHERE name = 'Laptop Lenovo');
+
+INSERT INTO products (name, price, stock)
+SELECT 'Monitor Dell 27"', 249.50, 30
+WHERE NOT EXISTS (SELECT 1 FROM products WHERE name = 'Monitor Dell 27"');
+
+INSERT INTO products (name, price, stock)
+SELECT 'Logitech MX Master', 99.00, 50
+WHERE NOT EXISTS (SELECT 1 FROM products WHERE name = 'Logitech MX Master');
+
+--INSERT INTO products (name, price, stock)
+--SELECT 'Logitech MX Master', 750.00, 12
+--WHERE NOT EXISTS (SELECT 1 FROM products WHERE name = 'Samsung Galaxy A17');
+
+SELECT * FROM products;
